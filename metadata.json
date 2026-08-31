@@ -1,0 +1,6 @@
+{
+  "name": "RetailSync AI",
+  "description": "AI-Powered Retail Intelligence Platform - Know Before You Go.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
